@@ -1,0 +1,10 @@
+<h2>Add new property</h2>
+
+<form method="post">
+  {% csrf_token %}
+  {{ form.as_p }}
+
+  <button type="submit">save</button>
+</form>
+
+<a href="{% url 'home' %}">Back to Home</a>
